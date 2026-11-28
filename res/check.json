@@ -1,0 +1,8 @@
+{
+ "batched_rel_l2": 0.0021031061187386513,
+ "batched_agree": 16,
+ "identity_dlogit": 0.0,
+ "layer0_dlogit": 0.0,
+ "layer0_agree": 16,
+ "n": 16
+}

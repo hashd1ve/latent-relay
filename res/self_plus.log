@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 20225.85it/s]
+hop 1 layer 0: gold_plus 100.0  gold_plus_distractor 0.0  shuffled 14.5
+hop 1 layer 6: gold_plus 100.0  gold_plus_distractor 0.0  shuffled 16.5
+hop 1 layer 9: gold_plus 100.0  gold_plus_distractor 0.0  shuffled 16.0
+hop 1 layer 12: gold_plus 99.5  gold_plus_distractor 0.5  shuffled 15.5
+hop 1 layer 18: gold_plus 100.0  gold_plus_distractor 0.0  shuffled 14.5
+hop 1 layer 24: gold_plus 72.5  gold_plus_distractor 26.0  shuffled 13.5
+hop 1 layer 30: gold_plus 45.5  gold_plus_distractor 30.5  shuffled 13.5
+hop 1: full 99.0, noinject_oracle 15.0, noinject_all 13.5  (127 s)
+hop 2 layer 0: gold_plus 100.0  gold_plus_distractor 0.0  shuffled 15.5
+hop 2 layer 6: gold_plus 100.0  gold_plus_distractor 0.0  shuffled 16.5
+hop 2 layer 9: gold_plus 99.5  gold_plus_distractor 0.5  shuffled 15.0
+hop 2 layer 12: gold_plus 98.0  gold_plus_distractor 2.0  shuffled 15.0
+hop 2 layer 18: gold_plus 80.0  gold_plus_distractor 20.0  shuffled 14.5
+hop 2 layer 24: gold_plus 40.0  gold_plus_distractor 59.5  shuffled 15.0
+hop 2 layer 30: gold_plus 27.0  gold_plus_distractor 66.0  shuffled 16.0
+hop 2: full 98.0, noinject_oracle 16.0, noinject_all 15.5  (163 s)
+saved res/self_plus.json

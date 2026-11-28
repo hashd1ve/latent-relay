@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 11446.33it/s]
+hop 1: final-output acc 99.3
+hop 2: final-output acc 43.0
+saved res/lens.json

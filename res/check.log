@@ -1,0 +1,5 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 9239.83it/s]
+batched vs single: max rel_l2 at layer 18 = 2.10e-03, argmax agree 16/16
+identity injection at layer 18: max |dlogit| = 0.000e+00
+all_doc relay at layer 0: max |dlogit| = 0.000e+00, argmax agree 16/16
+saved res/check.json

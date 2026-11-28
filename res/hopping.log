@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 11122.22it/s]
+screened 6000 queries x 5 prompts in 285 s
+screen: {'two': 575, 'first': 1174, 'second': 1933, 'ent': 744, 'rel': 228}; eligible failures 272
+cases: 111 from 11 bridge types
+  check after 8 cases: unpatched rerun = recorded run 8/8, identity patch = unpatched 8/8  (2.8 s per case)
+done 111 cases in 304 s
+saved res/hopping.json

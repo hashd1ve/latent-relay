@@ -1,0 +1,51 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 12817.01it/s]
+small cond hop 1: 99.3
+small cond hop 2: 43.0
+small blind hop 1: 99.3
+small blind hop 2: 33.0
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 8332.10it/s]
+map 9:9 r2 ridge 0.647 proc 0.545
+map 14:9 r2 ridge 0.626 proc 0.485
+map 19:9 r2 ridge 0.628 proc 0.467
+map 24:9 r2 ridge 0.627 proc 0.387
+cond_hop1 self layer 0: self_obj_last 17.3  self_obj_last_dis 16.3  self_obj_all 12.3  self_obj_all_dis 24.3  self_shuf 15.3
+cond_hop1 self layer 6: self_obj_last 16.3  self_obj_last_dis 15.7  self_obj_all 14.7  self_obj_all_dis 28.0  self_shuf 17.0
+cond_hop1 self layer 9: self_obj_last 17.0  self_obj_last_dis 16.0  self_obj_all 12.3  self_obj_all_dis 33.0  self_shuf 16.3
+cond_hop1 self layer 12: self_obj_last 15.7  self_obj_last_dis 15.7  self_obj_all 16.3  self_obj_all_dis 33.7  self_shuf 15.3
+cond_hop1 self layer 18: self_obj_last 14.3  self_obj_last_dis 15.3  self_obj_all 61.7  self_obj_all_dis 14.0  self_shuf 16.7
+cond_hop1 cross 9:9: ridge_obj_last 16.3  ridge_obj_last_dis 16.3  ridge_obj_all 15.3  ridge_obj_all_dis 33.0  proc_obj_last 17.0  proc_obj_last_dis 16.7  ridge_shuf 17.7
+cond_hop1 cross 14:9: ridge_obj_last 17.0  ridge_obj_last_dis 17.0  ridge_obj_all 16.7  ridge_obj_all_dis 31.3  proc_obj_last 15.3  proc_obj_last_dis 17.7  ridge_shuf 16.3
+cond_hop1 cross 19:9: ridge_obj_last 17.0  ridge_obj_last_dis 16.3  ridge_obj_all 15.3  ridge_obj_all_dis 32.7  proc_obj_last 17.0  proc_obj_last_dis 15.7  ridge_shuf 17.0
+cond_hop1 cross 24:9: ridge_obj_last 17.0  ridge_obj_last_dis 16.3  ridge_obj_all 16.0  ridge_obj_all_dis 33.0  proc_obj_last 16.3  proc_obj_last_dis 15.0  ridge_shuf 16.0
+cond_hop1: small 99.3 large 100.0 noinject 15.0 k 18.0/73.8 doc 252
+cond_hop2 self layer 0: self_obj_last 17.3  self_obj_last_dis 15.0  self_obj_all 15.3  self_obj_all_dis 20.7  self_shuf 16.7
+cond_hop2 self layer 6: self_obj_last 17.7  self_obj_last_dis 14.7  self_obj_all 16.0  self_obj_all_dis 26.3  self_shuf 18.7
+cond_hop2 self layer 9: self_obj_last 17.0  self_obj_last_dis 16.3  self_obj_all 14.7  self_obj_all_dis 31.3  self_shuf 17.0
+cond_hop2 self layer 12: self_obj_last 17.0  self_obj_last_dis 14.7  self_obj_all 15.3  self_obj_all_dis 32.7  self_shuf 16.3
+cond_hop2 self layer 18: self_obj_last 16.7  self_obj_last_dis 12.3  self_obj_all 21.0  self_obj_all_dis 33.7  self_shuf 18.3
+cond_hop2 cross 9:9: ridge_obj_last 17.7  ridge_obj_last_dis 15.0  ridge_obj_all 16.0  ridge_obj_all_dis 30.0  proc_obj_last 15.3  proc_obj_last_dis 14.3  ridge_shuf 17.0
+cond_hop2 cross 14:9: ridge_obj_last 18.0  ridge_obj_last_dis 15.3  ridge_obj_all 17.7  ridge_obj_all_dis 32.0  proc_obj_last 15.7  proc_obj_last_dis 14.7  ridge_shuf 17.0
+cond_hop2 cross 19:9: ridge_obj_last 18.0  ridge_obj_last_dis 14.0  ridge_obj_all 17.0  ridge_obj_all_dis 30.3  proc_obj_last 14.3  proc_obj_last_dis 16.3  ridge_shuf 17.3
+cond_hop2 cross 24:9: ridge_obj_last 17.0  ridge_obj_last_dis 14.0  ridge_obj_all 16.0  ridge_obj_all_dis 30.0  proc_obj_last 15.0  proc_obj_last_dis 15.7  ridge_shuf 17.7
+cond_hop2: small 43.0 large 97.0 noinject 18.0 k 18.0/73.8 doc 252
+blind_hop1 self layer 0: self_obj_last 16.3  self_obj_last_dis 17.0  self_obj_all 17.0  self_obj_all_dis 21.3  self_shuf 16.0
+blind_hop1 self layer 6: self_obj_last 16.3  self_obj_last_dis 16.3  self_obj_all 16.7  self_obj_all_dis 23.7  self_shuf 15.7
+blind_hop1 self layer 9: self_obj_last 16.0  self_obj_last_dis 17.3  self_obj_all 18.0  self_obj_all_dis 27.0  self_shuf 15.7
+blind_hop1 self layer 12: self_obj_last 15.7  self_obj_last_dis 16.7  self_obj_all 17.0  self_obj_all_dis 29.7  self_shuf 16.0
+blind_hop1 self layer 18: self_obj_last 17.0  self_obj_last_dis 15.7  self_obj_all 18.3  self_obj_all_dis 25.3  self_shuf 16.7
+blind_hop1 cross 9:9: ridge_obj_last 16.7  ridge_obj_last_dis 17.7  ridge_obj_all 17.7  ridge_obj_all_dis 28.3  proc_obj_last 15.3  proc_obj_last_dis 16.3  ridge_shuf 17.0
+blind_hop1 cross 14:9: ridge_obj_last 17.3  ridge_obj_last_dis 16.3  ridge_obj_all 17.3  ridge_obj_all_dis 29.0  proc_obj_last 15.3  proc_obj_last_dis 16.3  ridge_shuf 16.0
+blind_hop1 cross 19:9: ridge_obj_last 17.3  ridge_obj_last_dis 16.0  ridge_obj_all 18.3  ridge_obj_all_dis 28.7  proc_obj_last 14.7  proc_obj_last_dis 16.7  ridge_shuf 15.7
+blind_hop1 cross 24:9: ridge_obj_last 17.7  ridge_obj_last_dis 17.3  ridge_obj_all 16.3  ridge_obj_all_dis 28.7  proc_obj_last 15.7  proc_obj_last_dis 15.0  ridge_shuf 16.0
+blind_hop1: small 99.3 large 100.0 noinject 16.3 k 18.0/73.8 doc 252
+blind_hop2 self layer 0: self_obj_last 15.7  self_obj_last_dis 16.7  self_obj_all 15.3  self_obj_all_dis 21.0  self_shuf 16.7
+blind_hop2 self layer 6: self_obj_last 18.0  self_obj_last_dis 15.0  self_obj_all 12.3  self_obj_all_dis 24.0  self_shuf 16.7
+blind_hop2 self layer 9: self_obj_last 17.3  self_obj_last_dis 15.7  self_obj_all 15.7  self_obj_all_dis 33.0  self_shuf 17.3
+blind_hop2 self layer 12: self_obj_last 14.3  self_obj_last_dis 16.0  self_obj_all 15.3  self_obj_all_dis 32.7  self_shuf 17.0
+blind_hop2 self layer 18: self_obj_last 15.0  self_obj_last_dis 15.3  self_obj_all 17.0  self_obj_all_dis 23.7  self_shuf 17.3
+blind_hop2 cross 9:9: ridge_obj_last 15.0  ridge_obj_last_dis 15.0  ridge_obj_all 15.3  ridge_obj_all_dis 32.0  proc_obj_last 16.0  proc_obj_last_dis 15.3  ridge_shuf 16.7
+blind_hop2 cross 14:9: ridge_obj_last 15.0  ridge_obj_last_dis 13.3  ridge_obj_all 17.3  ridge_obj_all_dis 31.3  proc_obj_last 15.3  proc_obj_last_dis 14.3  ridge_shuf 15.7
+blind_hop2 cross 19:9: ridge_obj_last 16.0  ridge_obj_last_dis 14.0  ridge_obj_all 17.3  ridge_obj_all_dis 30.3  proc_obj_last 15.7  proc_obj_last_dis 14.0  ridge_shuf 17.0
+blind_hop2 cross 24:9: ridge_obj_last 16.3  ridge_obj_last_dis 14.3  ridge_obj_all 17.7  ridge_obj_all_dis 30.7  proc_obj_last 15.3  proc_obj_last_dis 14.0  ridge_shuf 17.3
+blind_hop2: small 33.0 large 81.7 noinject 17.0 k 18.0/73.8 doc 252
+saved res/facts.json

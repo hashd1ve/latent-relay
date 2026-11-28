@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 9748.20it/s]
+small cond hop 1: 99.3
+small cond hop 2: 43.0
+small blind hop 1: 99.3
+small blind hop 2: 33.0
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 11689.26it/s]
+map 9:9 r2 ridge 0.647 proc 0.545
+map 14:9 r2 ridge 0.626 proc 0.485
+map 19:9 r2 ridge 0.628 proc 0.467
+map 24:9 r2 ridge 0.627 proc 0.387
+cond_hop1 self layer 0: self_subj_obj_last 18.0  self_subj_obj_last_dis 16.7  self_shuf 17.7
+cond_hop1 self layer 6: self_subj_obj_last 16.7  self_subj_obj_last_dis 17.7  self_shuf 17.0
+cond_hop1 self layer 9: self_subj_obj_last 17.7  self_subj_obj_last_dis 16.7  self_shuf 16.7
+cond_hop1 self layer 12: self_subj_obj_last 16.7  self_subj_obj_last_dis 18.0  self_shuf 17.0
+cond_hop1 self layer 18: self_subj_obj_last 18.0  self_subj_obj_last_dis 16.3  self_shuf 18.0
+cond_hop1 cross 9:9: ridge_subj_obj_last 18.7  ridge_subj_obj_last_dis 17.0  proc_subj_obj_last 17.3  proc_subj_obj_last_dis 16.7  ridge_shuf 17.3

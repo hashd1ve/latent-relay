@@ -1,0 +1,18 @@
+{
+ "Qwen/Qwen3-1.7B-Base|hop1": {
+  "acc": 97.0,
+  "distractor": 2.0
+ },
+ "Qwen/Qwen3-1.7B-Base|hop2": {
+  "acc": 41.0,
+  "distractor": 43.0
+ },
+ "Qwen/Qwen3-8B-Base|hop1": {
+  "acc": 99.0,
+  "distractor": 1.0
+ },
+ "Qwen/Qwen3-8B-Base|hop2": {
+  "acc": 99.0,
+  "distractor": 1.0
+ }
+}

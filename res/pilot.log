@@ -1,0 +1,33 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 10158.48it/s]
+Qwen/Qwen3-1.7B-Base 1 {'acc': 97.0, 'distractor': 2.0}
+Qwen/Qwen3-1.7B-Base 2 {'acc': 41.0, 'distractor': 43.0}
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 9948.92it/s]
+Qwen/Qwen3-8B-Base 1 {'acc': 99.0, 'distractor': 1.0}
+Qwen/Qwen3-8B-Base 2 {'acc': 99.0, 'distractor': 1.0}
+example prompt:
+Read the facts below, then answer the question.
+Question: In which city is the company that Plaimkrel Soxdroux works for headquartered?
+
+Facts:
+Flaergron Industries is headquartered in Testan.
+Naimon Krou is employed by Trumdrai Partners.
+Kugux Re grew up in Flollais.
+Naimon Krou is a native of Testan.
+Paxbes Stoul is a native of Testan.
+Faixdrer Flexsaen works for Sorlo Holdings.
+Kugux Re has a job at Flaergron Industries.
+Veipaem Roultrox has a job at Staethrou Industries.
+Sorlo Holdings is headquartered in Flollais.
+Paxbes Stoul is employed by Stumfend Labs.
+Plaimkrel Soxdroux works for Kaflaend Industries.
+Plaimkrel Soxdroux grew up in Drainnar.
+Faixdrer Flexsaen is a native of Drainnar.
+The headquarters of Kaflaend Industries are in Gindaeth.
+Trumdrai Partners is headquartered in Bendmes.
+The headquarters of Staethrou Industries are in Drainnar.
+Stumfend Labs is headquartered in Flemmand.
+Veipaem Roultrox was born in Testan.
+
+Question: In which city is the company that Plaimkrel Soxdroux works for headquartered?
+Answer: The company that Plaimkrel Soxdroux works for is headquartered in
+saved res/pilot_n6.json

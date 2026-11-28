@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 12660.39it/s]
+  check after 16 examples: cached-prefix rerun agrees with the full forward 16/16, max |dlogit| none 0.256, ident 0.289  (13 s)
+dev_hop2: base 35.7 (lure 47.3), none 34.7, best real overall t1|12|21|real 38.7  (259 s)
+  check after 16 examples: cached-prefix rerun agrees with the full forward 15/16, max |dlogit| none 0.362, ident 0.324  (13 s)
+test_hop2: base 43.0 (lure 40.3), none 43.0, best real overall t1|9|21|real 47.3  (260 s)
+  check after 16 examples: cached-prefix rerun agrees with the full forward 16/16, max |dlogit| none 0.271, ident 0.234  (11 s)
+test_hop1: base 99.3 (lure 0.3), none 99.3, best real overall cue|0|15|real 99.7  (218 s)
+saved res/backpatch.json

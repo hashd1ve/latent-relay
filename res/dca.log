@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 9027.96it/s]
+  check: cached full arm agrees with the plain forward on 16/16
+Qwen3-4B-Base cond_hop1: full 94.3  mask@3 93.7  mask@6 92.7  mask@9 91.3  mask@12 94.7  mask@15 96.3  mask@18 93.0  mask@21 65.7  mask@24 43.7  maskpre@15 99.0  (48 s)
+Qwen3-4B-Base cond_hop2: full 68.7  mask@3 63.3  mask@6 66.0  mask@9 70.3  mask@12 69.3  mask@15 71.3  mask@18 67.0  mask@21 49.7  mask@24 29.7  maskpre@15 72.7  (45 s)
+Qwen3-4B-Base cond_hop3: full 36.7  mask@3 36.0  mask@6 36.7  mask@9 37.3  mask@12 36.7  mask@15 33.7  mask@18 25.3  mask@21 21.0  mask@24 13.0  maskpre@15 34.7  (50 s)
+Qwen3-4B-Base blind_hop2: full 51.3  mask@3 45.7  mask@6 50.3  mask@9 51.0  mask@12 28.0  mask@15 25.0  mask@18 20.0  mask@21 15.3  mask@24 15.7  maskpre@15 39.0  (45 s)
+Qwen3-4B-Base blind_hop3: full 33.0  mask@3 34.0  mask@6 34.3  mask@9 31.7  mask@12 17.7  mask@15 15.0  mask@18 12.7  mask@21 14.0  mask@24 14.7  maskpre@15 21.7  (48 s)
+saved res/dca_Qwen3-4B-Base.json

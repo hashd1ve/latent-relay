@@ -1,0 +1,37 @@
+example 3-hop prompt:
+Read the facts below, then answer the question.
+Question: In which country is the headquarters of the company that Southbrair Lo works for?
+
+Facts:
+Southbrair Lo grew up in Stemdor.
+The headquarters of Kousdex Partners are in Skosvou.
+Fleilpleinke is located in Flaimmar.
+Stemdor is a city in Bumstan.
+The headquarters of Poundfar Logistics are in Breixpis.
+Stegrei Partners has its headquarters in Stemdor.
+Skosvou lies in Mouthstammar.
+Denthath Dokrir has a job at Kousdex Partners.
+Reindtam Partners has its headquarters in Biskraithtrai.
+Gaetrath Draes works for Reindtam Partners.
+Nodrir is located in Maemstan.
+Sistha Tax works for Stegrei Partners.
+Zixgux Gol grew up in Biskraithtrai.
+Mazei Faes has a job at Saithdrou Systems.
+Gaetrath Draes was born in Skosvou.
+Truxdraim Works is headquartered in Fleilpleinke.
+Southbrair Lo works for Poundfar Logistics.
+Sistha Tax is a native of Fleilpleinke.
+Zixgux Gol works for Truxdraim Works.
+Mazei Faes was born in Skosvou.
+Breixpis is a city in Tengomland.
+Biskraithtrai lies in Thendgeinora.
+Saithdrou Systems is headquartered in Nodrir.
+Denthath Dokrir is a native of Biskraithtrai.
+
+Question: In which country is the headquarters of the company that Southbrair Lo works for?
+Answer: The headquarters of the company that Southbrair Lo works for are in
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 9636.65it/s]
+Qwen3-0.6B-Base hop 1: full 93.7 (lure 0.7)  0:93.7  5:95.0  7:93.7  9:93.7  12:88.7  14:83.7  16:69.3  19:47.0  21:36.3  24:25.3  (68 s)
+Qwen3-0.6B-Base hop 2: full 39.3 (lure 13.0)  0:39.3  5:41.7  7:42.3  9:42.0  12:44.0  14:40.3  16:30.0  19:23.0  21:22.7  24:21.0  (70 s)
+Qwen3-0.6B-Base hop 3: full 18.3 (lure 21.3)  0:18.3  5:20.3  7:20.3  9:19.3  12:17.0  14:18.7  16:18.0  19:19.7  21:20.0  24:18.7  (75 s)
+saved res/depth_0.6B.json
